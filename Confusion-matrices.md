@@ -1,0 +1,23 @@
+### What is a confusion matrix?
+A confusion matrix is a table layout that allows the performance of a classifier to be visualised. Such a matrix can be applied to a binary classifier (two classes) or a classifier with any number of classes.
+
+Within a confusion matrix we find the following:
+* True Positives (TPs): the number of positive instances that the classifier correctly identified as positive.
+* True Negatives (TNs): the number of negative instances that the classifier correctly identified as negative.
+* 
+
+### Example of a binary classifier
+
+I am starting with an example set out by DataSchool and I will try and build on this so I grasp the principles with more complex classifiers. I find
+
+
+
+
+
+
+
+
+
+### Sources
+Big Science and Big Data Analytics, EMC Education Services, page 224-225
+https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/
