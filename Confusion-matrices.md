@@ -14,7 +14,7 @@ Ideally a classifier has a large TP and TN and small numbers for FP and FN.
 
 I am starting with an example set out by DataSchool and I will try and build on this so I grasp the principles with more complex classifiers. I find that it is a leap from saying "the principles apply to a classifier where classes > 2" to actually understanding that. [Specifically I am going to work out what this means for a larger classifier.]
 
-Example (from DataSchool):![](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
+[Example ](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/):![](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
 
 We have n= 165 patients. They have either tested positive for something or not. 
 We can see that:
@@ -23,7 +23,7 @@ We can see that:
 *10 were predicted to have the illness and don't. We falsely predicted the positive class. FP (Also known as Type 1 Error)
 *5 were predicted to not have the illness and actually do. We falsely predicted the negative class. FN ( Also known as Type 2 Error)
 
-The next step is to work out the rates:
+The next step is to work model evaluation metrics. These metrics will help us choose between models:
 
 * True Positive Rate/ Recall/ Sensitivity : Those who actually have the illness are predicted to have it. TP/actual yes = (100/105 = 0.95)
 * True Negative Rate: Those who don't have the illness are predicted to not have it. TN/actual no (50/60 = 0.83)
@@ -38,6 +38,15 @@ There are a few other important concepts & terms:
 ###Model outputs
 Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
 Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
+
+###What about when there are more than two classes
+If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
+So some metrics are adapted for multi class models.
+
+Accuracy and misclassification rates extend naturally to multi-class models.
+
+With 3 classes
+Accuracy is computed by adding numbers across the diagonal
 
 ### Sources
 Big Science and Big Data Analytics, EMC Education Services, page 224-225
