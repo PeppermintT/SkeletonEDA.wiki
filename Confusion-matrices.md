@@ -35,18 +35,16 @@ There are a few other important concepts & terms:
 * Precision - when it predicts yes (or in this case illness) how often is it correct. TP/ predicted yes (100/110 = 0.91)
 * Prevelance - how often does yes (in this case illness) occur in the sample. Actual yes/total (105/165 = 0.64)
 
-###Model outputs
+### Model outputs
 Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
 Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
 
-###What about when there are more than two classes
+### What about when there are more than two classes
 If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
 So some metrics are adapted for multi class models.
 
-Accuracy and misclassification rates extend naturally to multi-class models.
-
-With 3 classes
-Accuracy is computed by adding numbers across the diagonal
+Accuracy and misclassification (error) rates extend naturally to multi-class models.
+Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
 
 ### Sources
 Big Science and Big Data Analytics, EMC Education Services, page 224-225
