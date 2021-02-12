@@ -1,5 +1,5 @@
 ### What is a confusion matrix?
-A confusion matrix is a table layout that allows the performance of a classifier to be visualised. Such a matrix can be applied to a binary classifier (two classes) or a classifier with any number of classes.
+A confusion matrix is a table layout that allows the performance of a classifier to be visualised. Such a matrix can be applied to a binary classifier (two classes) or a classifier with any number of classes for which the true values are known. A confusion matrix is not used when numeric values are being predicted (eg regression model).
 
 Within a confusion matrix we find the following:
 * True Positives (TPs): the number of positive instances that the classifier correctly identified as positive.
@@ -20,8 +20,8 @@ We have n= 165 patients. They have either tested positive for something or not.
 We can see that:
 *50 were predicted to not have the illness and actually don't. TN
 *100 were predicted to have the illness and actually do. TP
-*10 were predicted to have the illness and don't. FP
-*5 were predicted to not have the illness and actually do. FN
+*10 were predicted to have the illness and don't. We falsely predicted the positive class. FP (Also known as Type 1 Error)
+*5 were predicted to not have the illness and actually do. We falsely predicted the negative class. FN ( Also known as Type 2 Error)
 
 The next step is to work out the rates:
 
@@ -35,7 +35,9 @@ There are a few other important concepts & terms:
 * Precision - when it predicts yes (or in this case illness) how often is it correct. TP/ predicted yes (100/110 = 0.91)
 * Prevelance - how often does yes (in this case illness) occur in the sample. Actual yes/total (105/165 = 0.64)
 
-
+###Model outputs
+Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
+Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
 
 ### Sources
 Big Science and Big Data Analytics, EMC Education Services, page 224-225
