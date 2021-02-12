@@ -16,9 +16,10 @@ I am starting with an example set out by DataSchool and I will try and build on 
 
 Example (from DataSchool):
 
+
 ![](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
 
-
+[Data School Binary Classifier Example](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
 
 
 
