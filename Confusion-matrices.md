@@ -12,7 +12,13 @@ Ideally a classifier has a large TP and TN and small numbers for FP and FN.
 
 ### Example of a binary classifier
 
-I am starting with an example set out by DataSchool and I will try and build on this so I grasp the principles with more complex classifiers. I find
+I am starting with an example set out by DataSchool and I will try and build on this so I grasp the principles with more complex classifiers. I find that it is a leap from saying "the principles apply to a classifier where classes > 2" to actually understanding that. [Specifically I am going to work out what this means for a larger classifier.]
+
+Example (from DataSchool):
+
+![](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
+
+
 
 
 
