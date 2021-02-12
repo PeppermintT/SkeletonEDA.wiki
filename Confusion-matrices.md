@@ -4,7 +4,11 @@ A confusion matrix is a table layout that allows the performance of a classifier
 Within a confusion matrix we find the following:
 * True Positives (TPs): the number of positive instances that the classifier correctly identified as positive.
 * True Negatives (TNs): the number of negative instances that the classifier correctly identified as negative.
-* 
+* False Positives (FPs): the number of instances the classifier identified as positive but are actually negative.
+* False Negatives (FNs): the number of instances the classifier identified as negative but are actually positive.
+
+What is a good classifier?
+Ideally a classifier has a large TP and TN and small numbers for FP and FN.
 
 ### Example of a binary classifier
 
