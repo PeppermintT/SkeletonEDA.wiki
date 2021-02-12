@@ -14,13 +14,20 @@ Ideally a classifier has a large TP and TN and small numbers for FP and FN.
 
 I am starting with an example set out by DataSchool and I will try and build on this so I grasp the principles with more complex classifiers. I find that it is a leap from saying "the principles apply to a classifier where classes > 2" to actually understanding that. [Specifically I am going to work out what this means for a larger classifier.]
 
-Example (from DataSchool):
+Example (from DataSchool):![](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
 
+We have n= 165 patients. They have either tested positive for something or not. 
+We can see that:
+*50 were predicted to not have the illness and actually don't. TN
+*100 were predicted to have the illness and actually do. TP
+*10 were predicted to have the illness and don't. FP
+*5 were predicted to not have the illness and actually do. FN
 
-![](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
+The next step is to work out the rates:
 
-[Data School Binary Classifier Example](https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/)
+*True Positive Rate : Those who actually have the illess/ total predicted to have it (100/105)
 
+True
 
 
 
