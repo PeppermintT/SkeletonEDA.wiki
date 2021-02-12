@@ -39,12 +39,19 @@ There are a few other important concepts & terms:
 Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
 Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
 
+
+
 ### What about when there are more than two classes?
 If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
 So some metrics are adapted for multi class models.
 
 Accuracy and misclassification (error) rates extend naturally to multi-class models.
 Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
+
+### Where next
+ - re-listen to the Kevin video on 3 classes. (19 mins onwards)
+-Look at J model output and think how it applies
+- find the sci kit learn documentation that tells me how a confusion matrix is laid out for sci kit learn.
 
 ### Sources
 Big Science and Big Data Analytics, EMC Education Services, page 224-225
