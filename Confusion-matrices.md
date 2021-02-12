@@ -32,7 +32,8 @@ The next step is to work out the rates:
 There are a few other important concepts & terms:
 * Accuracy : how often is the classifier correct. ((TN + TP)/ n). (50 + 100)/ 165 = 0.91)
 * Misclassification or Error Rate: how often is it wrong. This is 1- Accuracy or (FP + FN)/n). 15/165 = 0.09
-
+* Precision - when it predicts yes (or in this case illness) how often is it correct. TP/ predicted yes (100/110 = 0.91)
+* Prevelance - how often does yes (in this case illness) occur in the sample. Actual yes/total (105/165 = 0.64)
 
 
 
