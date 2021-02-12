@@ -25,9 +25,9 @@ We can see that:
 
 The next step is to work out the rates:
 
-*True Positive Rate/ Recall/ Sensitivity : Those who actually have the illness are predicted to have it. TP/actual yes = (100/105 = 0.95)
-*True Negative Rate: Those who don't have the illness are predicted to not have it. TN/actual no (50/60 = 0.83)
-*False Positive Rate: When it is no, how often does it predict no. FP/actual no (10/60 = 0.17)
+* True Positive Rate/ Recall/ Sensitivity : Those who actually have the illness are predicted to have it. TP/actual yes = (100/105 = 0.95)
+* True Negative Rate: Those who don't have the illness are predicted to not have it. TN/actual no (50/60 = 0.83)
+* False Positive Rate: When it is no, how often does it predict no. FP/actual no (10/60 = 0.17)
 
 There are a few other important concepts & terms:
 * Accuracy : how often is the classifier correct. ((TN + TP)/ n). (50 + 100)/ 165 = 0.91)
