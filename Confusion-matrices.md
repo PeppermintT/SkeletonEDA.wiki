@@ -25,9 +25,9 @@ We can see that:
 
 The next step is to work model evaluation metrics. These metrics will help us choose between models:
 
-* True Positive Rate/ Recall/ Sensitivity : Those who actually have the illness are predicted to have it. TP/actual yes = (100/105 = 0.95)
-* True Negative Rate: Those who don't have the illness are predicted to not have it. TN/actual no (50/60 = 0.83)
-* False Positive Rate: When it is no, how often does it predict no. FP/actual no (10/60 = 0.17)
+* True Positive Rate/ Recall (ML Lingo)/ Sensitivity (Sciency Lingo) : Those who actually have the illness are predicted to have it. TP/actual yes = (100/105 = 0.95)
+* True Negative Rate (Specificity may be the more common term) : It's actually no and it's predicted no. TN/actual no (50/60 = 0.83)
+* False Positive Rate: When it is actually no, how often does it predict yes. FP/actual no (10/60 = 0.17)
 
 There are a few other important concepts & terms:
 * Accuracy : how often is the classifier correct. ((TN + TP)/ n). (50 + 100)/ 165 = 0.91)
@@ -39,7 +39,7 @@ There are a few other important concepts & terms:
 Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
 Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
 
-### What about when there are more than two classes
+### What about when there are more than two classes?
 If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
 So some metrics are adapted for multi class models.
 
