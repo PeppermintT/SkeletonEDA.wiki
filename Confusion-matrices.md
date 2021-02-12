@@ -49,7 +49,7 @@ Accuracy and misclassification (error) rates extend naturally to multi-class mod
 Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
 
 ### Where next
- - re-listen to the Kevin video on 3 classes. (19 mins onwards)
+ - re-listen to the youtube (link in inbox) video on 3 classes. (19 mins onwards)
 -Look at J model output and think how it applies
 - find the sci kit learn documentation that tells me how a confusion matrix is laid out for sci kit learn.
 
