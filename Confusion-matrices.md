@@ -42,13 +42,12 @@ Software output won't have labels like in the blog. Basically we need to check d
 Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
 
 
-
 ### What about when there are more than two classes?
-If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
-So some metrics are adapted for multi class models.
 
-Accuracy and misclassification (error) rates extend naturally to multi-class models.
-Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
+* If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
+* So some metrics are adapted for multi class models.
+* Accuracy and misclassification (error) rates extend naturally to multi-class models.
+*Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
 
 #### Let's take a three class example
 
@@ -69,7 +68,7 @@ When it predicted zero, how often was it correct? 1 out of 2. So 50%.
 Precision & recall are very popular metrics because they can apply to  multi-class problems.
 
 ### Where next
- - re-listen to the youtube (link in inbox) video on 3 classes. (19 mins onwards)
+ 
 -Look at J model output and think how it applies
 - find the sci kit learn documentation that tells me how a confusion matrix is laid out for sci kit learn.
 
