@@ -76,8 +76,14 @@ Precision & recall are very popular metrics because they can apply to  multi-cla
 ### Ten class example from sci-kit learn documentation
 * Not labelled. Sc-kit learn convention is the true values are on the left and the predicted values are on the top.
 * Convention is alphabetical or numeric order starting top left.
-* Diagonals are the correct predictions. Let's pick 5 - the largest number not on the diagonal - and what that means. Actual value of 3 and predicted value of 8 - represents 5 cases where true value was 3 and the actual was 8.  (This makes sense because it was an image classification problem and 3s and 8s look similar)
+* Diagonals are the correct predictions. Let's pick 5 - the largest number not on the diagonal - and what that means. Actual value of 3 and predicted value of 8 - represents 5 cases where true value was 3 and the actual was 8.  (This makes sense because it was an image classification problem and 3s and 8s look similar). In this model, 8s did not get predicted as 3s.
+* Looking at the report - we see that 3s have the worst recall. This makes sense from the confusion matrix.
 
+### Choice of metric depends on business problem
+
+* Ultimately this is a value judgement about which errors to minimise.
+* Example of email spam filter (where the positive class is spam). False negatives are more acceptable than false positives as we'd be happier with the occasional bit of spam rather than missing an important email. Here we would optimise for precision or specificity.
+* Example of a fraud transaction detection (where the positive class is fraud). Here false positives (normal transactions that are flagged as possible fraud) are more acceptable than false negatives (where fraudulent transactions are not detected).
 
 ### Sources
 Big Science and Big Data Analytics, EMC Education Services, page 224-225
