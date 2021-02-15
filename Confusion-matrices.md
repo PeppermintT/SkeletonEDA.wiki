@@ -38,16 +38,16 @@ There are a few other important concepts & terms:
 If you have a binary model and you are asked for the Precision ratio and the the recall ratio the convention is to calculate and report this for the positive class. (It is possible to calculate both these ratios for the "no" or the "negative" class, but that is not the convention.)
 
 ### Model outputs
-Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
-Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
+* Software output won't have labels like in the blog. 
+* Basically we need to check documentation for layout of confusion matrix.
+* Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses.
 
 
 ### What about when there are more than two classes?
 
 * If you have more than two classes it is confusing to use these terms (TP, TN, FP, FN). 
-* So some metrics are adapted for multi class models.
-* Accuracy and misclassification (error) rates extend naturally to multi-class models.
-*Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
+* Some metrics are adapted for multi class models. Accuracy and misclassification (error) rates extend naturally to multi-class models.
+* Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
 
 #### Let's take a three class example
 
@@ -67,10 +67,9 @@ When it predicted zero, how often was it correct? 1 out of 2. So 50%.
 
 Precision & recall are very popular metrics because they can apply to  multi-class problems.
 
-### Where next
- 
--Look at J model output and think how it applies
-- find the sci kit learn documentation that tells me how a confusion matrix is laid out for sci kit learn.
+The sci-kit learn documentation [example](https://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html#sphx-glr-auto-examples-model-selection-plot-confusion-matrix-py) shows a 3 by 3 matrix. Both raw data and normalised data is shown.
+
+* The diagonal elements represent the number of points for which the predicted label is equal to the true label. Off diagonal elements are miss-classified by the classifier. Higher diagonal values are better as they indicate many correct predictions.
 
 ### Ten class example from sci-kit learn documentation
 * Not labelled. Sc-kit learn convention is the true values are on the left and the predicted values are on the top.
@@ -84,6 +83,9 @@ Precision & recall are very popular metrics because they can apply to  multi-cla
 * Example of email spam filter (where the positive class is spam). False negatives are more acceptable than false positives as we'd be happier with the occasional bit of spam rather than missing an important email. Here we would optimise for precision or specificity.
 * Example of a fraud transaction detection (where the positive class is fraud). Here false positives (normal transactions that are flagged as possible fraud) are more acceptable than false negatives (where fraudulent transactions are not detected).
 
+
+
 ### Sources
-Big Science and Big Data Analytics, EMC Education Services, page 224-225
-https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/
+* Big Science and Big Data Analytics, EMC Education Services, page 224-225
+* https://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/    (including the Youtube video specifically)
+
