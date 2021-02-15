@@ -35,6 +35,8 @@ There are a few other important concepts & terms:
 * Precision - when it predicts yes (or in this case illness) how often is it correct. TP/ predicted yes (100/110 = 0.91)
 * Prevelance - how often does yes (in this case illness) occur in the sample. Actual yes/total (105/165 = 0.64)
 
+If you have a binary model and you are asked for the Precision ratio and the the recall ratio the convention is to calculate and report this for the positive class. (It is possible to calculate both these ratios for the "no" or the "negative" class, but that is not the convention.)
+
 ### Model outputs
 Software output won't have labels like in the blog. Basically we need to check documentation for layout of confusion matrix.
 Scikit learn layout is actual on the left, predicted on the top. This is the layout the blog post uses. (Task - S - find the docs and read them).
@@ -48,10 +50,34 @@ So some metrics are adapted for multi class models.
 Accuracy and misclassification (error) rates extend naturally to multi-class models.
 Accuracy is computed by adding numbers across the diagonal and dividing by the total number of predictions.
 
+#### Let's take a three class example
+
+This is reported in the youtube clip (22 mins in).
+
+Sci-kit learn output:
+y_true = [0,1,2,2,2]
+y_pred = [0,0,2,2,1]
+
+1) Accuracy: we can see that the prediction was right 3 out of 5. So accuracy is 3/5 (60%).
+
+2) Recall - (class zero)
+When true value is zero, how often did it predict zero. We can see that this happened 100% of the time.
+
+3) Precision - (class zero)
+When it predicted zero, how often was it correct? 1 out of 2. So 50%.
+
+Precision & recall are very popular metrics because they can apply to  multi-class problems.
+
 ### Where next
  - re-listen to the youtube (link in inbox) video on 3 classes. (19 mins onwards)
 -Look at J model output and think how it applies
 - find the sci kit learn documentation that tells me how a confusion matrix is laid out for sci kit learn.
+
+### Ten class example from sci-kit learn documentation
+* Not labelled. Sc-kit learn convention is the true values are on the left and the predicted values are on the top.
+* Convention is alphabetical or numeric order starting top left.
+* Diagonals are the correct predictions. Let's pick 5 - the largest number not on the diagonal - and what that means. Actual value of 3 and predicted value of 8 - represents 5 cases where true value was 3 and the actual was 8.  (This makes sense because it was an image classification problem and 3s and 8s look similar)
+
 
 ### Sources
 Big Science and Big Data Analytics, EMC Education Services, page 224-225
